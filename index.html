@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Burger’z — Smash Burgers in Al Haram</title>
+<meta name="claude:search" content="Draft one-page website for Burger’z, a smash burger restaurant in Al Haram, Giza. Has a menu tab with prices, and shows favourites, opening hours, address, phone and a directions link, in a bold charcoal and orange style.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff8ee;--card:#fff;--text:#20160f;--muted:#6d5c50;--acc:#b83c00;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17110d;--card:#241b15;--text:#fbeee0;--muted:#bda997;--acc:#ff8a3d;--on:#1a0f08;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17110d;--card:#241b15;--text:#fbeee0;--muted:#bda997;--acc:#ff8a3d;--on:#1a0f08;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Cairo,system-ui,sans-serif;line-height:1.6}
+main{max-width:52rem;margin:auto;padding:1.25rem}
+header{text-align:center;padding:3rem 0 2rem}
+h1{font-size:clamp(3rem,14vw,6rem);margin:0;font-weight:900;color:var(--acc);line-height:1.1}
+h2{margin:2.5rem 0 1rem}
+.btn{display:inline-block;margin:.35rem;padding:.7rem 1.4rem;border-radius:99px;background:var(--acc);color:var(--on);font-weight:700;text-decoration:none;border:2px solid var(--acc)}
+.btn.alt{background:transparent;color:var(--acc)}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
+.card{background:var(--card);border-radius:1rem;padding:1.25rem}
+.card h3{margin:0;color:var(--acc)}
+table{width:100%;border-collapse:collapse}td{padding:.35rem 0;border-bottom:1px solid #8884}td+td{text-align:right}
+nav{display:flex;justify-content:center;gap:.5rem;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:.5rem 0}
+nav a{padding:.4rem 1.6rem;border-radius:99px;font-weight:700;text-decoration:none;color:var(--acc);border:2px solid var(--acc)}
+nav a[aria-current]{background:var(--acc);color:var(--on)}
+[hidden]{display:none}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+footer{color:var(--muted);text-align:center;font-size:.85rem;padding:2rem 0}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Burger’z</h1>
+<p><strong>Smash burgers in Al Haram, Giza</strong></p>
+<a class="btn" href="tel:+201064833264">Call to order</a>
+<a class="btn alt" href="https://maps.app.goo.gl/8U5hDx48j53Di9MN7" target="_blank" rel="noopener">Get directions</a>
+</header>
+<nav><a href="#home">Home</a><a href="#menu">Menu</a></nav>
+<section id="v-menu">
+<div class="grid" style="margin-top:1.5rem">
+<div class="card"><h3>Classic Burger’z (with fries)</h3><table><tr><td>Single</td><td>130 LE</td></tr><tr><td>Double</td><td>170 LE</td></tr><tr><td>Triple</td><td>200 LE</td></tr><tr><td>Quatro</td><td>230 LE</td></tr></table></div>
+<div class="card"><h3>Cheese Bomb (with fries)</h3><table><tr><td>Single</td><td>160 LE</td></tr><tr><td>Double</td><td>200 LE</td></tr><tr><td>Triple</td><td>230 LE</td></tr><tr><td>Quatro</td><td>260 LE</td></tr></table></div>
+<div class="card"><h3>Fries</h3><table><tr><td>Fries</td><td>40 LE</td></tr><tr><td>Cheese Fries</td><td>80 LE</td></tr><tr><td>Single Smash Fries</td><td>120 LE</td></tr><tr><td>Double Smash Fries</td><td>150 LE</td></tr></table></div>
+<div class="card"><h3>Extras</h3><table><tr><td>BBQ</td><td>20 LE</td></tr><tr><td>Bun</td><td>20 LE</td></tr><tr><td>Cheese Sauce</td><td>20 LE</td></tr><tr><td>Tasty Sauce</td><td>20 LE</td></tr><tr><td>Cheese Bomb</td><td>40 LE</td></tr><tr><td>Ketchup Cup</td><td>15 LE</td></tr><tr><td>Jalapeño</td><td>20 LE</td></tr><tr><td>Caramelized Onions</td><td>20 LE</td></tr></table></div>
+<div class="card"><h3>Drinks</h3><table><tr><td>Wiles (Cola)</td><td>25 LE</td></tr><tr><td>Wiles (Creamy)</td><td>25 LE</td></tr><tr><td>Spiro Spathis</td><td>25 LE</td></tr></table></div>
+</div>
+</section>
+<section id="v-home">
+
+<h2>Favourites</h2>
+<div class="grid">
+<div class="card"><h3>Smashed Cheeseburger</h3><p>Seared thin on the grill, with melted cheese. Go double if you’re hungry.</p></div>
+<div class="card"><h3>Smashburger Fries</h3><p>Loaded fries with smash burger goodness. Ask for caramelised onions.</p></div>
+</div>
+
+<h2>Opening hours</h2>
+<div class="card">
+<table>
+<tr><td>Saturday – Thursday</td><td>12:00 PM – 3:00 AM</td></tr>
+<tr><td>Friday</td><td>2:00 PM – 3:00 AM</td></tr>
+</table>
+</div>
+
+<h2>Find us</h2>
+<div class="card">
+<p dir="rtl" lang="ar">حدائق البوابة الأولى، ١٢٩ز بجوار كافيه الخان، الضغط العالي، الهرم، الجيزة</p>
+<p>Al Haram, Giza, next to Al Khan café</p>
+<p><a class="btn alt" href="tel:+201064833264">+20 10 64833264</a></p>
+</div>
+</section>
+<script>
+function show(){var m=location.hash==='#menu';document.getElementById('v-menu').hidden=!m;document.getElementById('v-home').hidden=m;document.querySelectorAll('nav a').forEach(function(a){if((a.hash==='#menu')===m)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})}
+addEventListener('hashchange',show);show();
+</script>
+<footer>Draft website, pending approval by the restaurant.</footer>
+</main>
+</body>
+</html>
